@@ -1,0 +1,24 @@
+---
+import Brand from "./Brand.astro";
+import { languages, footers } from "../i18n.js";
+const { lang = "en" } = Astro.props;
+const text = footers[lang];
+const full = lang === "en";
+---
+<footer class="site-footer"><div class="wrap-wide">
+<div class="footer-grid">
+<div><Brand /><p style="margin-top:.75rem">{text.about}</p></div>
+{full ? (
+  <>
+    <div><h4>Tools</h4><ul><li><a href="/">Reels Downloader</a></li><li><a href="/video">Video Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-and-conditions">Terms of Service</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="/guides">Guides</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul></div>
+  </>
+) : (
+  <div><ul><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-and-conditions">Terms of Service</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul></div>
+)}
+</div>
+<div class="legal-line"><p class="lang-links">{languages.map((l, i) => (
+  <>{i > 0 && " · "}<a href={l.href} hreflang={l.code} lang={l.code} aria-current={full && l.code === lang ? "true" : undefined}>{l.name}</a></>
+))}</p>{text.legal.map((t) => <p>{t}</p>)}</div>
+</div></footer>

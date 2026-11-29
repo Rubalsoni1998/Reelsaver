@@ -1,0 +1,147 @@
+---
+import Base from "../layouts/Base.astro";
+import Tool from "../components/Tool.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Audio Downloader – Save Reel Sound | ReelSaver",
+  "description": "Free Instagram audio downloader. Save the sound from a public reel or video as an audio file. No app, no login, works on any device.",
+  "keywords": "instagram audio downloader, download instagram audio, instagram reel audio download, save reel sound, instagram music downloader, instagram to m4a, extract audio from instagram reel",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/audio",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Instagram Audio Downloader",
+        "url": "https://reelsaver.mxcalculator.com/audio",
+        "description": "Free Instagram audio downloader. Save the sound from a public reel or video as an audio file. No app, no login, works on any device.",
+        "keywords": "instagram audio downloader, download instagram audio, instagram reel audio download, save reel sound, instagram music downloader, instagram to m4a, extract audio from instagram reel",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to use the Instagram Audio Downloader",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copy the reel or video link from Instagram.",
+            "text": "Copy the reel or video link from Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Paste it into the box above.",
+            "text": "Paste it into the box above."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Press \"Download Audio\".",
+            "text": "Press \"Download Audio\"."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install an app or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download from a private account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep a copy of what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my link fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Instagram Audio Downloader",
+            "item": "https://reelsaver.mxcalculator.com/audio"
+          }
+        ]
+      }
+    ]
+  },
+  "current": "/audio"
+};
+const tool = {
+  "kind": "audio",
+  "type": "audio",
+  "placeholder": "Paste an Instagram reel or video link…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Paste link",
+  "submitLabel": "Download Audio",
+  "autoLabel": "Auto-submit on paste",
+  "reportHref": "/contact-us",
+  "reportLabel": "Report an issue"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Instagram Audio Downloader</h1>
+<p class="lead">Keep just the sound from a public reel or video as an audio file.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>Heard a song, voice-over or sound effect in a reel and want to keep it? The Instagram Audio Downloader saves the sound from a public reel or video as an audio file.</p><p>You get the audio track as an M4A file when Instagram provides it separately. If the sound only comes bundled with the video, you receive the MP4 instead.</p></section>
+<section><h2>How to use the Instagram Audio Downloader</h2><ol class="steps"><li>Copy the reel or video link from Instagram.</li><li>Paste it into the box above.</li><li>Press &quot;Download Audio&quot;.</li></ol></section>
+<section><h2>What you get</h2><ul class="checks"><li>Audio from public reels and videos.</li><li>M4A file when a separate audio track exists.</li><li>No account and no app.</li><li>Fast, free and works in any browser.</li></ul></section>
+<section><h2>Tips</h2><ul class="checks"><li>Paste the reel or video link, not the audio page link.</li><li>Check you have the right to use the sound before reusing it anywhere.</li><li>Only public posts can be fetched.</li></ul>
+<div class="note"><strong>Note:</strong> Downloaded media is for personal use only. Don't repost, sell or use it commercially without the creator's permission.</div></section>
+<section><h2>Quick answers</h2><details><summary>Is ReelSaver really free?</summary><p>Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development.</p></details><details><summary>Do I need to install an app or software?</summary><p>No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up.</p></details><details><summary>Can I download from a private account?</summary><p>No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password.</p></details><details><summary>Do you keep a copy of what I download?</summary><p>No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for.</p></details><details><summary>Why did my link fail?</summary><p>Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later.</p></details></section>
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/">Reels Downloader</a></li><li><a href="/video">Video Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+</div></main>
+</Base>

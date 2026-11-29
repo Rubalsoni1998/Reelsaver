@@ -1,0 +1,146 @@
+---
+import Base from "../layouts/Base.astro";
+import Tool from "../components/Tool.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Story Downloader – Save Live Stories | ReelSaver",
+  "description": "Free Instagram story downloader. Paste the link of a live public story and save the photo or video to your device. No login needed.",
+  "keywords": "instagram story downloader, download instagram stories, save instagram story, story saver, ig story download, instagram story video download, anonymous story download",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/stories",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Instagram Story Downloader",
+        "url": "https://reelsaver.mxcalculator.com/stories",
+        "description": "Free Instagram story downloader. Paste the link of a live public story and save the photo or video to your device. No login needed.",
+        "keywords": "instagram story downloader, download instagram stories, save instagram story, story saver, ig story download, instagram story video download, anonymous story download",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to use the Instagram Story Downloader",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Open the story and copy its link.",
+            "text": "Open the story and copy its link."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Paste it into the box above.",
+            "text": "Paste it into the box above."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Press \"Download Story\".",
+            "text": "Press \"Download Story\"."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install an app or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download from a private account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep a copy of what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my link fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Instagram Story Downloader",
+            "item": "https://reelsaver.mxcalculator.com/stories"
+          }
+        ]
+      }
+    ]
+  }
+};
+const tool = {
+  "kind": "story",
+  "type": "story",
+  "placeholder": "Paste an Instagram story link…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Paste link",
+  "submitLabel": "Download Story",
+  "autoLabel": "Auto-submit on paste",
+  "reportHref": "/contact-us",
+  "reportLabel": "Report an issue"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Instagram Story Downloader</h1>
+<p class="lead">Paste the link of a live public story and save it to your device.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>Stories disappear after 24 hours. The Instagram Story Downloader lets you save a public story while it is still live, as a photo or a video, without recording your screen.</p><p>Story links look like instagram.com/stories/username/123456. Paste the full link, press the button and the file is ready.</p></section>
+<section><h2>How to use the Instagram Story Downloader</h2><ol class="steps"><li>Open the story and copy its link.</li><li>Paste it into the box above.</li><li>Press &quot;Download Story&quot;.</li></ol></section>
+<section><h2>What you get</h2><ul class="checks"><li>Saves live public stories as image or video.</li><li>No login or account required.</li><li>Original file, no screen recording.</li><li>Works on mobile and desktop.</li></ul></section>
+<section><h2>Tips</h2><ul class="checks"><li>A story can only be saved while it is live.</li><li>Instagram restricts access to stories, so some may be unavailable.</li><li>Private accounts can&#x27;t be fetched.</li></ul>
+<div class="note"><strong>Note:</strong> Downloaded media is for personal use only. Don't repost, sell or use it commercially without the creator's permission.</div></section>
+<section><h2>Quick answers</h2><details><summary>Is ReelSaver really free?</summary><p>Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development.</p></details><details><summary>Do I need to install an app or software?</summary><p>No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up.</p></details><details><summary>Can I download from a private account?</summary><p>No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password.</p></details><details><summary>Do you keep a copy of what I download?</summary><p>No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for.</p></details><details><summary>Why did my link fail?</summary><p>Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later.</p></details></section>
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/">Reels Downloader</a></li><li><a href="/video">Video Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+</div></main>
+</Base>

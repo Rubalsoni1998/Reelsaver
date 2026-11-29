@@ -1,0 +1,17 @@
+---
+import Brand from "./Brand.astro";
+import { tools, languages } from "../i18n.js";
+const { lang = "en", current } = Astro.props;
+---
+<header class="site-header"><div class="wrap-wide">
+<Brand />
+{lang === "en" ? (
+  <nav aria-label="Tools"><ul class="tabs">{tools.map((t) => (
+    <li><a href={t.href} aria-current={current === t.href ? "page" : undefined}>{t.label}</a></li>
+  ))}</ul></nav>
+) : (
+  <nav aria-label="Languages"><ul class="tabs">{languages.map((l) => (
+    <li><a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === lang ? "page" : undefined}>{l.name}</a></li>
+  ))}</ul></nav>
+)}
+</div></header>

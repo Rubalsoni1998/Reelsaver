@@ -1,0 +1,180 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tool from "../../components/Tool.astro";
+const page = {
+  "lang": "es",
+  "title": "Descargar Reels de Instagram – Guardar Reels Gratis | ReelSaver",
+  "description": "Descargador gratuito de Reels de Instagram. Pega el enlace de un reel público y guárdalo en MP4 con la calidad original. Sin app ni inicio de sesión.",
+  "keywords": "descargar reels de instagram, descargar videos de instagram, guardar reels, bajar reels instagram, instagram reels downloader español, reel a mp4",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/es/",
+  "base": "/",
+  "alternates": [
+    {
+      "lang": "en",
+      "href": "https://reelsaver.mxcalculator.com/"
+    },
+    {
+      "lang": "hi",
+      "href": "https://reelsaver.mxcalculator.com/hi/"
+    },
+    {
+      "lang": "es",
+      "href": "https://reelsaver.mxcalculator.com/es/"
+    },
+    {
+      "lang": "pt",
+      "href": "https://reelsaver.mxcalculator.com/pt/"
+    },
+    {
+      "lang": "id",
+      "href": "https://reelsaver.mxcalculator.com/id/"
+    },
+    {
+      "lang": "ar",
+      "href": "https://reelsaver.mxcalculator.com/ar/"
+    },
+    {
+      "lang": "tr",
+      "href": "https://reelsaver.mxcalculator.com/tr/"
+    },
+    {
+      "lang": "x-default",
+      "href": "https://reelsaver.mxcalculator.com/"
+    }
+  ],
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Descargar Reels de Instagram",
+        "url": "https://reelsaver.mxcalculator.com/es/",
+        "description": "Descargador gratuito de Reels de Instagram. Pega el enlace de un reel público y guárdalo en MP4 con la calidad original. Sin app ni inicio de sesión.",
+        "keywords": "descargar reels de instagram, descargar videos de instagram, guardar reels, bajar reels instagram, instagram reels downloader español, reel a mp4",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "es"
+      },
+      {
+        "@type": "HowTo",
+        "name": "Descargar Reels de Instagram",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copia el enlace del reel desde Instagram.",
+            "text": "Copia el enlace del reel desde Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Pégalo en la casilla de arriba.",
+            "text": "Pégalo en la casilla de arriba."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Pulsa «Descargar reel» y guarda el archivo.",
+            "text": "Pulsa «Descargar reel» y guarda el archivo."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿ReelSaver es realmente gratis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. No hay cuenta, suscripción ni pagos. A veces pueden aparecer anuncios para cubrir el alojamiento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo descargar reels de cuentas privadas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Solo se pueden obtener publicaciones públicas y nunca te pedimos tu usuario ni tu contraseña de Instagram."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde se guarda el vídeo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En la ubicación de descargas habitual de tu navegador. En Android suele ser la carpeta Descargas y en iPhone la app Archivos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se pierde calidad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Te damos el mismo archivo que Instagram ofrece para esa publicación, a menudo hasta 1080p. No podemos mejorar lo que subió el creador."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué falla mi enlace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Causas habituales: la cuenta es privada, la publicación se borró, el enlace es de otro tipo o Instagram rechaza peticiones temporalmente. Revisa el enlace e inténtalo de nuevo más tarde."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Descargar Reels de Instagram",
+            "item": "https://reelsaver.mxcalculator.com/es/"
+          }
+        ]
+      }
+    ]
+  }
+};
+const tool = {
+  "kind": "reel",
+  "type": "reel",
+  "placeholder": "Pega el enlace de un reel de Instagram…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Pegar enlace",
+  "submitLabel": "Descargar reel",
+  "autoLabel": "Enviar automáticamente al pegar",
+  "reportHref": "/contact-us",
+  "reportLabel": "Informar de un problema"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Descargar Reels de Instagram</h1>
+<p class="lead">Pega el enlace de un reel público y obtén un MP4 que puedes guardar, compartir en privado o ver sin conexión. Gratis, rápido y sin aplicaciones.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>ReelSaver es una herramienta online gratuita para guardar reels públicos de Instagram en tu móvil u ordenador. No hay que instalar nada ni crear una cuenta: copia el enlace, pégalo y en unos segundos tienes el archivo.</p></section>
+<section id="steps"><h2>Cómo descargar un reel de Instagram en 3 pasos</h2><ol class="steps"><li>Copia el enlace del reel desde Instagram.</li><li>Pégalo en la casilla de arriba.</li><li>Pulsa «Descargar reel» y guarda el archivo.</li></ol></section>
+<section id="features"><h2>Por qué usar ReelSaver</h2><ul class="checks"><li>Calidad original: recibes el archivo tal como lo sirve Instagram, sin marca de agua añadida por nosotros.</li><li>Funciona en Android, iPhone, iPad, Windows y Mac desde el navegador.</li><li>Sin cuenta, sin inicio de sesión y sin app. Solo necesitas el enlace.</li><li>No guardamos tus descargas en nuestros servidores.</li></ul></section>
+<section id="faq"><h2>Preguntas frecuentes</h2><details><summary>¿ReelSaver es realmente gratis?</summary><p>Sí. No hay cuenta, suscripción ni pagos. A veces pueden aparecer anuncios para cubrir el alojamiento.</p></details><details><summary>¿Puedo descargar reels de cuentas privadas?</summary><p>No. Solo se pueden obtener publicaciones públicas y nunca te pedimos tu usuario ni tu contraseña de Instagram.</p></details><details><summary>¿Dónde se guarda el vídeo?</summary><p>En la ubicación de descargas habitual de tu navegador. En Android suele ser la carpeta Descargas y en iPhone la app Archivos.</p></details><details><summary>¿Se pierde calidad?</summary><p>No. Te damos el mismo archivo que Instagram ofrece para esa publicación, a menudo hasta 1080p. No podemos mejorar lo que subió el creador.</p></details><details><summary>¿Por qué falla mi enlace?</summary><p>Causas habituales: la cuenta es privada, la publicación se borró, el enlace es de otro tipo o Instagram rechaza peticiones temporalmente. Revisa el enlace e inténtalo de nuevo más tarde.</p></details></section>
+<div class="note">Los reels pertenecen a sus creadores. Guárdalos solo para uso personal y no los republiques ni los vendas sin permiso.</div>
+</div></main>
+</Base>

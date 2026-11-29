@@ -1,0 +1,16 @@
+---
+// The downloader box: link input, Paste / Download buttons, auto-submit switch and the
+// area where results and errors appear. The behaviour lives in src/scripts/app.js,
+// which Base.astro loads on every page.
+const { kind, type, placeholder, ariaLabel, pasteLabel, submitLabel, autoLabel, reportHref, reportLabel } = Astro.props;
+---
+<form id="dl-form" class="tool-form" data-kind={kind} data-type={type} autocomplete="off" novalidate>
+<input type="text" id="link-input" placeholder={placeholder} aria-label={ariaLabel} inputmode="url" autocapitalize="off" spellcheck="false">
+<button type="button" id="paste-btn" class="btn ghost">{pasteLabel}</button>
+<button type="submit" id="submit-btn" class="btn">{submitLabel}</button>
+</form>
+<div class="tool-meta">
+<label><input type="checkbox" id="auto-submit"> {autoLabel}</label>
+<a href={reportHref}>{reportLabel}</a>
+</div>
+<div id="state" class="state" aria-live="polite"></div>

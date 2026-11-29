@@ -1,0 +1,22 @@
+# Cloudflare Pages headers
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+
+# Astro puts the bundled JavaScript in /_astro/ with a hash in the file name,
+# so it can be cached for a year safely.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images and icons change rarely.
+/assets/og-image.png
+  Cache-Control: public, max-age=604800
+/assets/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+/assets/favicon.svg
+  Cache-Control: public, max-age=604800
+/favicon.ico
+  Cache-Control: public, max-age=604800

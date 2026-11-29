@@ -1,0 +1,147 @@
+---
+import Base from "../layouts/Base.astro";
+import Tool from "../components/Tool.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Photo Downloader – Save Photos as JPG | ReelSaver",
+  "description": "Free Instagram photo downloader. Save public photo posts as JPG images in the best size Instagram provides. Works on any device.",
+  "keywords": "instagram photo downloader, download instagram photo, save instagram pictures, instagram image downloader, instagram photo to jpg, download instagram post photo, ig photo download",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/photo",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Instagram Photo Downloader",
+        "url": "https://reelsaver.mxcalculator.com/photo",
+        "description": "Free Instagram photo downloader. Save public photo posts as JPG images in the best size Instagram provides. Works on any device.",
+        "keywords": "instagram photo downloader, download instagram photo, save instagram pictures, instagram image downloader, instagram photo to jpg, download instagram post photo, ig photo download",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to use the Instagram Photo Downloader",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copy the post's link from Instagram.",
+            "text": "Copy the post's link from Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Paste it into the box above.",
+            "text": "Paste it into the box above."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Press \"Download Photo\".",
+            "text": "Press \"Download Photo\"."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install an app or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download from a private account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep a copy of what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my link fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Instagram Photo Downloader",
+            "item": "https://reelsaver.mxcalculator.com/photo"
+          }
+        ]
+      }
+    ]
+  },
+  "current": "/photo"
+};
+const tool = {
+  "kind": "photo",
+  "type": "photo",
+  "placeholder": "Paste an Instagram photo link…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Paste link",
+  "submitLabel": "Download Photo",
+  "autoLabel": "Auto-submit on paste",
+  "reportHref": "/contact-us",
+  "reportLabel": "Report an issue"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Instagram Photo Downloader</h1>
+<p class="lead">Paste a public photo post link and save the picture as a JPG.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>The Instagram Photo Downloader saves pictures from public posts as JPG files, so you can keep an image on your phone or computer without taking a screenshot.</p><p>Screenshots crop the picture and lower its quality. ReelSaver fetches the image file itself, in the size Instagram provides.</p></section>
+<section><h2>How to use the Instagram Photo Downloader</h2><ol class="steps"><li>Copy the post&#x27;s link from Instagram.</li><li>Paste it into the box above.</li><li>Press &quot;Download Photo&quot;.</li></ol></section>
+<section><h2>What you get</h2><ul class="checks"><li>Saves public photo posts as JPG.</li><li>No screenshots, no cropping, no interface clutter in the picture.</li><li>No account and no app needed.</li><li>Works on phones, tablets and computers.</li></ul></section>
+<section><h2>Tips</h2><ul class="checks"><li>This tool is for photo posts. If the post is a video, use the Video or Reels tool instead.</li><li>Image size depends on what Instagram provides for that post.</li><li>Only public accounts can be fetched.</li></ul>
+<div class="note"><strong>Note:</strong> Downloaded media is for personal use only. Don't repost, sell or use it commercially without the creator's permission.</div></section>
+<section><h2>Quick answers</h2><details><summary>Is ReelSaver really free?</summary><p>Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development.</p></details><details><summary>Do I need to install an app or software?</summary><p>No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up.</p></details><details><summary>Can I download from a private account?</summary><p>No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password.</p></details><details><summary>Do you keep a copy of what I download?</summary><p>No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for.</p></details><details><summary>Why did my link fail?</summary><p>Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later.</p></details></section>
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/">Reels Downloader</a></li><li><a href="/video">Video Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+</div></main>
+</Base>

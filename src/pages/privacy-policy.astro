@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+const page = {
+  "lang": "en",
+  "title": "Privacy Policy — ReelSaver",
+  "description": "Privacy Policy for ReelSaver.",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/privacy-policy",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy Policy",
+            "item": "https://reelsaver.mxcalculator.com/privacy-policy"
+          }
+        ]
+      }
+    ]
+  }
+};
+---
+<Base {...page}>
+<main><div class="wrap doc"><h1>Privacy Policy</h1><h2>What we collect</h2><p>ReelSaver does not ask for an account, a password or any personal details. The links you paste are used only to fetch the file you requested.</p><h2>Technical data</h2><p>To prevent abuse we briefly keep your IP address in memory for rate limiting. Pasted links and the files you download are not saved.</p><h2>What we don&#x27;t store</h2><p>We don&#x27;t keep copies of your downloads. Files are delivered directly from the original platform&#x27;s servers.</p><h2>Cookies and ads</h2><p>We may use basic cookies and show ads to cover running costs. Third-party ad providers may set their own cookies under their own policies.</p><h2>Local preferences</h2><p>Your auto-submit choice is saved in your own browser and never sent to us.</p><h2>Contact</h2><p>Questions about privacy? Reach us at support@mxcalculator.com.</p></div></main>
+</Base>

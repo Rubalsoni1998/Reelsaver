@@ -1,0 +1,307 @@
+---
+import Base from "../layouts/Base.astro";
+import Tool from "../components/Tool.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Reels Downloader – Save Reels Free | ReelSaver",
+  "description": "Free Instagram reels downloader. Paste a public reel link and save it as an MP4 in original quality. No app, no login, no watermark added.",
+  "keywords": "instagram reels downloader, reel saver, download instagram reels, instagram video downloader, save instagram reels, instagram reels download online, reels downloader HD, download reels without app, instagram downloader free, save reels to gallery, instagram reel to mp4",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/",
+  "alternates": [
+    {
+      "lang": "en",
+      "href": "https://reelsaver.mxcalculator.com/"
+    },
+    {
+      "lang": "hi",
+      "href": "https://reelsaver.mxcalculator.com/hi/"
+    },
+    {
+      "lang": "es",
+      "href": "https://reelsaver.mxcalculator.com/es/"
+    },
+    {
+      "lang": "pt",
+      "href": "https://reelsaver.mxcalculator.com/pt/"
+    },
+    {
+      "lang": "id",
+      "href": "https://reelsaver.mxcalculator.com/id/"
+    },
+    {
+      "lang": "ar",
+      "href": "https://reelsaver.mxcalculator.com/ar/"
+    },
+    {
+      "lang": "tr",
+      "href": "https://reelsaver.mxcalculator.com/tr/"
+    },
+    {
+      "lang": "x-default",
+      "href": "https://reelsaver.mxcalculator.com/"
+    }
+  ],
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://reelsaver.mxcalculator.com/#org",
+        "name": "ReelSaver",
+        "url": "https://reelsaver.mxcalculator.com/",
+        "logo": "https://reelsaver.mxcalculator.com/assets/apple-touch-icon.png",
+        "email": "support@mxcalculator.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://reelsaver.mxcalculator.com/#website",
+        "name": "ReelSaver",
+        "url": "https://reelsaver.mxcalculator.com/",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://reelsaver.mxcalculator.com/#org"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "ReelSaver",
+        "url": "https://reelsaver.mxcalculator.com/",
+        "description": "Free online tool to save public Instagram reels, videos, photos and audio.",
+        "keywords": "instagram reels downloader, reel saver, download instagram reels, instagram video downloader, save instagram reels, instagram reels download online, reels downloader HD, download reels without app, instagram downloader free, save reels to gallery, instagram reel to mp4",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to download Instagram reels",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copy the reel's link from Instagram.",
+            "text": "Copy the reel's link from Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Paste it into the box above.",
+            "text": "Paste it into the box above."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Press \"Download Reel\" and save the file.",
+            "text": "Press \"Download Reel\" and save the file."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install an app or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Instagram links can I paste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public reel, post and video links, including the link you get from Share > Copy link in the Instagram app. Live stories are handled by the Story Downloader page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What quality will my video be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You get the best MP4 Instagram serves for that post, commonly up to 1080p. We fetch the original file instead of re-encoding it, so we never lower the quality, but we can't raise it above what the creator uploaded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the video have a watermark?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ReelSaver does not add a watermark, logo or overlay. The file you receive is the one Instagram delivers for the post."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download from a private account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does the downloaded file go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Into your browser's normal download location. On iPhone it lands in the Files app; on Android it is usually in Downloads and can be opened from your gallery or file manager. On a computer, check your Downloads folder."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a limit on how many reels I can save?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no daily cap and no fee. To keep the service quick for everyone, we limit how many links one connection can check per minute. If you hit it, wait a moment and try again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver safe to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is nothing to install and no sign-up, so there is no account or app that could be compromised. Use the real site address and ignore any pop-up asking you to install something."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep a copy of what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on iPhone, Android and PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The site is fully responsive and works in current versions of Chrome, Safari, Firefox and Edge on Android, iPhone, iPad, Windows, Mac and Linux."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my link fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I reuse or repost what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only for personal use, and only where you have the right to. The media belongs to its creator, so don't repost, sell or use it commercially without permission."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "current": "/"
+};
+const tool = {
+  "kind": "reel",
+  "type": "reel",
+  "placeholder": "Paste an Instagram reel link…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Paste link",
+  "submitLabel": "Download Reel",
+  "autoLabel": "Auto-submit on paste",
+  "reportHref": "/contact-us",
+  "reportLabel": "Report an issue"
+};
+---
+<Base {...page}>
+<main>
+<div class="wrap">
+<section class="hero">
+<h1>Instagram Reels Downloader</h1>
+<p class="lead">Paste a public reel link and get an MP4 you can keep, share privately or watch offline. Free, quick and no app required.</p>
+<Tool {...tool} />
+</section>
+
+<section id="about">
+<p>ReelSaver is a free online Instagram reels downloader. It lets you save any public reel to your phone or computer so you can watch it later without internet, keep a favourite clip, or send it to a friend. There is nothing to install and no account to create: copy a link, paste it, and the file is ready in a few seconds.</p>
+</section>
+
+<section id="steps">
+<h2>How to download Instagram reels in 3 steps</h2>
+<ol class="steps"><li>Copy the reel&#x27;s link from Instagram.</li><li>Paste it into the box above.</li><li>Press &quot;Download Reel&quot; and save the file.</li></ol>
+<div class="flow" aria-label="Copy, paste, save"><span class="node">Copy link</span><span class="arrow">→</span><span class="node">Paste here</span><span class="arrow">→</span><span class="node">Save the MP4</span></div>
+</section>
+
+<section id="how-it-works">
+<h2>How does an Instagram reels downloader work?</h2>
+<p>Instagram has no save button for other people&#x27;s reels. A downloader fills that gap: you give it the address of a public post, it looks up the video file Instagram already serves for that post, and it hands the file back to your browser as a normal download.</p><p>Because ReelSaver passes along the original file instead of recording your screen, the picture and sound stay as sharp as the creator uploaded them. Nothing is re-compressed, and we don&#x27;t stamp our own logo on the video.</p>
+</section>
+
+<section id="features">
+<h2>Why people choose ReelSaver</h2>
+<ul class="checks"><li>Original quality: the file is fetched as Instagram serves it, with no watermark or logo added by us.</li><li>Saves to any device: Android, iPhone, iPad, Windows, Mac or tablet, straight from the browser.</li><li>No account, no login and no app. You only need the link of a public reel.</li><li>Paste and go: with auto-submit on, a valid link starts fetching the moment you paste it.</li><li>Free to use. Occasional ads help us pay for hosting and keep improving the tool.</li><li>Private by design: your downloads are streamed to you and never stored on our servers.</li></ul>
+</section>
+
+<section id="auto-submit">
+<h2>Auto-submit: paste and the download starts</h2>
+<p>With auto-submit switched on there is no extra button to press. As soon as you paste a valid Instagram link with Ctrl+V, Cmd+V or a long-press on your phone, ReelSaver begins fetching the reel. You can also tap Paste link, which reads the link from your clipboard and submits it in one tap.</p><p>Copied the link together with a caption or other text? That&#x27;s fine, the tool picks the link out for you. If what you pasted isn&#x27;t a valid link, the box turns red and nothing is sent. Once your file is ready the box clears itself, so you can paste the next link straight away.</p>
+</section>
+
+<section id="links">
+<h2>Instagram links that work</h2>
+<p>Copy the address of a public post straight from the Instagram app or website. These formats are recognised:</p>
+<ul class="checks"><li>instagram.com/reel/… (reel links)</li><li>instagram.com/p/… (feed posts that contain video)</li><li>instagram.com/share/… (links from the app&#x27;s Share &gt; Copy link)</li></ul>
+<p>Anything that isn't a valid link turns the box red and nothing is sent.</p>
+</section>
+
+<section id="formats">
+<h2>Save as video, photo or audio</h2>
+<p>Instagram doesn't let you download reels or other media from the app, so ReelSaver does it for you in the format you need. Reels download as MP4 video. Need only the sound, or a picture from a post? Use the <a href="/audio">Audio Downloader</a> and the <a href="/photo">Photo Downloader</a>. Quality always depends on what Instagram serves for the post, so a reel uploaded in HD is saved in HD.</p>
+<div class="chips"><span class="chip">MP4 video</span><span class="chip">JPG photo</span><span class="chip">M4A audio</span></div>
+</section>
+
+<section id="why">
+<h2>Why use ReelSaver?</h2>
+<p>Saving a clip you love usually means screen recording it, which lowers the quality and captures buttons and notifications along with the video. ReelSaver avoids that: paste the link and receive the original file in seconds.</p><p>Every download keeps the resolution the creator uploaded, often up to Full HD, and we add no watermark. You can save the same post as an MP4 video, a JPG photo or an audio track, whichever you need.</p><p>It is free, needs no login and never asks for your Instagram password. It runs in any modern browser on Android, iPhone, iPad, Windows and Mac, and because we don&#x27;t store your downloads, what you save stays between you and your device.</p>
+</section>
+
+<section id="tips">
+<h2>Tips for the best results</h2>
+<ul class="checks"><li>Make sure the account is public. Private and deleted posts can&#x27;t be fetched.</li><li>Use the Reels or Video tool for videos, the Photo tool for pictures and the Audio tool for sound only.</li><li>If a download link stops working, paste the original link again. Download links expire after a few minutes.</li><li>On iPhone, open the finished file from the Files app, then use Share &gt; Save Video to add it to Photos.</li><li>If Instagram is busy and the link fails, wait a minute and retry instead of refreshing repeatedly.</li></ul>
+</section>
+
+<section id="good-to-know">
+<h2>Good to know</h2>
+<p>Only public content can be downloaded. Download links expire after a few minutes, so if one stops working just paste the link again. We don't keep your downloads or ask for personal details.</p>
+<div class="note"><strong>Note:</strong> Reels belong to their creators. Save them for personal use and don't repost, sell or use them commercially without permission.</div>
+</section>
+
+<section id="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is ReelSaver really free?</summary><p>Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development.</p></details><details><summary>Do I need to install an app or software?</summary><p>No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up.</p></details><details><summary>Which Instagram links can I paste?</summary><p>Public reel, post and video links, including the link you get from Share &gt; Copy link in the Instagram app. Live stories are handled by the Story Downloader page.</p></details><details><summary>What quality will my video be?</summary><p>You get the best MP4 Instagram serves for that post, commonly up to 1080p. We fetch the original file instead of re-encoding it, so we never lower the quality, but we can&#x27;t raise it above what the creator uploaded.</p></details><details><summary>Does the video have a watermark?</summary><p>ReelSaver does not add a watermark, logo or overlay. The file you receive is the one Instagram delivers for the post.</p></details><details><summary>Can I download from a private account?</summary><p>No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password.</p></details><details><summary>Where does the downloaded file go?</summary><p>Into your browser&#x27;s normal download location. On iPhone it lands in the Files app; on Android it is usually in Downloads and can be opened from your gallery or file manager. On a computer, check your Downloads folder.</p></details><details><summary>Is there a limit on how many reels I can save?</summary><p>There is no daily cap and no fee. To keep the service quick for everyone, we limit how many links one connection can check per minute. If you hit it, wait a moment and try again.</p></details><details><summary>Is ReelSaver safe to use?</summary><p>There is nothing to install and no sign-up, so there is no account or app that could be compromised. Use the real site address and ignore any pop-up asking you to install something.</p></details><details><summary>Do you keep a copy of what I download?</summary><p>No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for.</p></details><details><summary>Does it work on iPhone, Android and PC?</summary><p>Yes. The site is fully responsive and works in current versions of Chrome, Safari, Firefox and Edge on Android, iPhone, iPad, Windows, Mac and Linux.</p></details><details><summary>Why did my link fail?</summary><p>Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later.</p></details><details><summary>Can I reuse or repost what I download?</summary><p>Only for personal use, and only where you have the right to. The media belongs to its creator, so don&#x27;t repost, sell or use it commercially without permission.</p></details>
+</section>
+
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/video">Video Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+
+<section id="dmca">
+<h2>Copyright and takedowns (DMCA)</h2>
+<p>ReelSaver respects copyright and acts on valid takedown notices under the Digital Millennium Copyright Act (17 U.S.C. 512). If you are a rights holder and believe a file reachable through this site infringes your work, email us with the post link and proof of ownership and we will review it promptly.</p>
+</section>
+</div>
+</main>
+</Base>

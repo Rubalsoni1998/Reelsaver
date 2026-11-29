@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+const page = {
+  "lang": "en",
+  "title": "About Us — ReelSaver",
+  "description": "About ReelSaver for ReelSaver.",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/about-us",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About Us",
+            "item": "https://reelsaver.mxcalculator.com/about-us"
+          }
+        ]
+      }
+    ]
+  }
+};
+---
+<Base {...page}>
+<main><div class="wrap doc"><h1>About ReelSaver</h1><h2>Who we are</h2><p>ReelSaver is an independent web tool built to make saving public Instagram and Facebook media simple. It runs entirely in your browser, with no app to install and no account to create.</p><h2>What ReelSaver does</h2><p>You paste the link of a public reel, video, photo, story or Facebook video, and ReelSaver fetches the original file and hands it to your browser as a normal download. It offers separate tools for reels, videos, photos and audio, plus pages for stories and Facebook videos.</p><h2>How it works</h2><p>When you submit a link, our server checks that it is a valid public post, looks up the media file that the platform already serves, and creates a short-lived download link. The file streams to your device and is not saved on our servers.</p><h2>Our principles</h2><p>We don&#x27;t ask for logins or personal details. We don&#x27;t store your downloads. We don&#x27;t add watermarks to your files. We respond to valid copyright takedown requests, and we ask every visitor to save content for personal use only and to respect the people who made it.</p><h2>What we are not</h2><p>ReelSaver is not affiliated with, endorsed by or sponsored by Instagram, Facebook or Meta. All media belongs to its creators.</p><h2>Get in touch</h2><p>Questions, bug reports or takedown requests are welcome on our Contact page.</p></div></main>
+</Base>

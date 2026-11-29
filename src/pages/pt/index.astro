@@ -1,0 +1,180 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tool from "../../components/Tool.astro";
+const page = {
+  "lang": "pt",
+  "title": "Baixar Reels do Instagram – Salvar Reels Grátis | ReelSaver",
+  "description": "Baixador gratuito de Reels do Instagram. Cole o link de um reel público e salve em MP4 com a qualidade original. Sem app e sem login.",
+  "keywords": "baixar reels do instagram, baixar vídeo do instagram, salvar reels, download reels instagram, instagram reels downloader português, reel para mp4",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/pt/",
+  "base": "/",
+  "alternates": [
+    {
+      "lang": "en",
+      "href": "https://reelsaver.mxcalculator.com/"
+    },
+    {
+      "lang": "hi",
+      "href": "https://reelsaver.mxcalculator.com/hi/"
+    },
+    {
+      "lang": "es",
+      "href": "https://reelsaver.mxcalculator.com/es/"
+    },
+    {
+      "lang": "pt",
+      "href": "https://reelsaver.mxcalculator.com/pt/"
+    },
+    {
+      "lang": "id",
+      "href": "https://reelsaver.mxcalculator.com/id/"
+    },
+    {
+      "lang": "ar",
+      "href": "https://reelsaver.mxcalculator.com/ar/"
+    },
+    {
+      "lang": "tr",
+      "href": "https://reelsaver.mxcalculator.com/tr/"
+    },
+    {
+      "lang": "x-default",
+      "href": "https://reelsaver.mxcalculator.com/"
+    }
+  ],
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Baixar Reels do Instagram",
+        "url": "https://reelsaver.mxcalculator.com/pt/",
+        "description": "Baixador gratuito de Reels do Instagram. Cole o link de um reel público e salve em MP4 com a qualidade original. Sem app e sem login.",
+        "keywords": "baixar reels do instagram, baixar vídeo do instagram, salvar reels, download reels instagram, instagram reels downloader português, reel para mp4",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "pt"
+      },
+      {
+        "@type": "HowTo",
+        "name": "Baixar Reels do Instagram",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copie o link do reel no Instagram.",
+            "text": "Copie o link do reel no Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Cole na caixa acima.",
+            "text": "Cole na caixa acima."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Clique em “Baixar reel” e salve o arquivo.",
+            "text": "Clique em “Baixar reel” e salve o arquivo."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O ReelSaver é realmente grátis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Não há conta, assinatura nem pagamento. Anúncios ocasionais podem aparecer para cobrir a hospedagem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso baixar reels de contas privadas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Só é possível obter publicações públicas e nunca pedimos seu usuário ou senha do Instagram."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde o vídeo é salvo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No local de downloads padrão do navegador. No Android costuma ser a pasta Downloads e no iPhone o app Arquivos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A qualidade diminui?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Entregamos o mesmo arquivo que o Instagram oferece para aquela publicação, geralmente até 1080p. Não dá para melhorar o que o criador enviou."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Por que meu link falhou?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Causas comuns: a conta é privada, a publicação foi apagada, o link é de outro tipo ou o Instagram está recusando pedidos temporariamente. Confira o link e tente de novo mais tarde."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Baixar Reels do Instagram",
+            "item": "https://reelsaver.mxcalculator.com/pt/"
+          }
+        ]
+      }
+    ]
+  }
+};
+const tool = {
+  "kind": "reel",
+  "type": "reel",
+  "placeholder": "Cole o link de um reel do Instagram…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Colar link",
+  "submitLabel": "Baixar reel",
+  "autoLabel": "Enviar automaticamente ao colar",
+  "reportHref": "/contact-us",
+  "reportLabel": "Relatar um problema"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Baixar Reels do Instagram</h1>
+<p class="lead">Cole o link de um reel público e receba um MP4 para guardar, compartilhar em particular ou assistir offline. Grátis, rápido e sem aplicativo.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>O ReelSaver é uma ferramenta online gratuita para salvar reels públicos do Instagram no celular ou no computador. Não é preciso instalar nada nem criar conta: copie o link, cole e em poucos segundos o arquivo está pronto.</p></section>
+<section id="steps"><h2>Como baixar um reel do Instagram em 3 passos</h2><ol class="steps"><li>Copie o link do reel no Instagram.</li><li>Cole na caixa acima.</li><li>Clique em “Baixar reel” e salve o arquivo.</li></ol></section>
+<section id="features"><h2>Por que usar o ReelSaver</h2><ul class="checks"><li>Qualidade original: você recebe o arquivo como o Instagram entrega, sem marca d&#x27;água adicionada por nós.</li><li>Funciona no Android, iPhone, iPad, Windows e Mac, direto no navegador.</li><li>Sem conta, sem login e sem app. Só o link.</li><li>Não guardamos seus downloads em nossos servidores.</li></ul></section>
+<section id="faq"><h2>Perguntas frequentes</h2><details><summary>O ReelSaver é realmente grátis?</summary><p>Sim. Não há conta, assinatura nem pagamento. Anúncios ocasionais podem aparecer para cobrir a hospedagem.</p></details><details><summary>Posso baixar reels de contas privadas?</summary><p>Não. Só é possível obter publicações públicas e nunca pedimos seu usuário ou senha do Instagram.</p></details><details><summary>Onde o vídeo é salvo?</summary><p>No local de downloads padrão do navegador. No Android costuma ser a pasta Downloads e no iPhone o app Arquivos.</p></details><details><summary>A qualidade diminui?</summary><p>Não. Entregamos o mesmo arquivo que o Instagram oferece para aquela publicação, geralmente até 1080p. Não dá para melhorar o que o criador enviou.</p></details><details><summary>Por que meu link falhou?</summary><p>Causas comuns: a conta é privada, a publicação foi apagada, o link é de outro tipo ou o Instagram está recusando pedidos temporariamente. Confira o link e tente de novo mais tarde.</p></details></section>
+<div class="note">Os reels pertencem aos seus criadores. Salve só para uso pessoal e não republique nem venda sem permissão.</div>
+</div></main>
+</Base>

@@ -1,0 +1,147 @@
+---
+import Base from "../layouts/Base.astro";
+import Tool from "../components/Tool.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Video Downloader – Save Videos as MP4 | ReelSaver",
+  "description": "Free Instagram video downloader. Save public feed videos, IGTV clips and reels as MP4 files in original quality. No app or login.",
+  "keywords": "instagram video downloader, download instagram video, save instagram video, instagram video to mp4, ig video download, instagram video saver online, download IGTV, instagram downloader",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/video",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Instagram Video Downloader",
+        "url": "https://reelsaver.mxcalculator.com/video",
+        "description": "Free Instagram video downloader. Save public feed videos, IGTV clips and reels as MP4 files in original quality. No app or login.",
+        "keywords": "instagram video downloader, download instagram video, save instagram video, instagram video to mp4, ig video download, instagram video saver online, download IGTV, instagram downloader",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to use the Instagram Video Downloader",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Copy the video's link from Instagram.",
+            "text": "Copy the video's link from Instagram."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Paste it into the box above.",
+            "text": "Paste it into the box above."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Press \"Download Video\".",
+            "text": "Press \"Download Video\"."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReelSaver really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install an app or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download from a private account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep a copy of what I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my link fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Instagram Video Downloader",
+            "item": "https://reelsaver.mxcalculator.com/video"
+          }
+        ]
+      }
+    ]
+  },
+  "current": "/video"
+};
+const tool = {
+  "kind": "video",
+  "type": "video",
+  "placeholder": "Paste an Instagram video link…",
+  "ariaLabel": "Link",
+  "pasteLabel": "Paste link",
+  "submitLabel": "Download Video",
+  "autoLabel": "Auto-submit on paste",
+  "reportHref": "/contact-us",
+  "reportLabel": "Report an issue"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero">
+<h1>Instagram Video Downloader</h1>
+<p class="lead">Turn a public Instagram video link into an MP4 file you can keep and watch offline.</p>
+<Tool {...tool} />
+</section>
+<section id="about"><p>ReelSaver&#x27;s Instagram Video Downloader saves public videos from the Instagram feed, IGTV and reels as MP4 files. Paste the link, press the button, and the file goes straight to your device.</p><p>The video is fetched as Instagram serves it, so the picture and sound keep their original quality and nothing is added on top.</p></section>
+<section><h2>How to use the Instagram Video Downloader</h2><ol class="steps"><li>Copy the video&#x27;s link from Instagram.</li><li>Paste it into the box above.</li><li>Press &quot;Download Video&quot;.</li></ol></section>
+<section><h2>What you get</h2><ul class="checks"><li>Works with feed videos, IGTV clips and reels.</li><li>MP4 with sound, in the best quality Instagram offers for that post.</li><li>No account, no app, no watermark added by us.</li><li>Runs in the browser on Android, iPhone, iPad, Windows and Mac.</li></ul></section>
+<section><h2>Tips</h2><ul class="checks"><li>The video must be on a public account.</li><li>Got a reel? The Reels Downloader on the home page works the same way.</li><li>Links expire after a few minutes, so paste the link again if a download stalls.</li></ul>
+<div class="note"><strong>Note:</strong> Downloaded media is for personal use only. Don't repost, sell or use it commercially without the creator's permission.</div></section>
+<section><h2>Quick answers</h2><details><summary>Is ReelSaver really free?</summary><p>Yes. There is no account, subscription or payment step, and nothing is hidden behind a paywall. Occasional ads may appear to cover hosting and development.</p></details><details><summary>Do I need to install an app or software?</summary><p>No. ReelSaver is a web tool that runs in your browser on a phone, tablet or computer. Nothing to download, nothing to set up.</p></details><details><summary>Can I download from a private account?</summary><p>No. Only public posts can be fetched. Private content stays private, and we never ask for your Instagram username or password.</p></details><details><summary>Do you keep a copy of what I download?</summary><p>No. The file is streamed to your browser and is not saved on our servers. The links you paste are used only to fetch the file you asked for.</p></details><details><summary>Why did my link fail?</summary><p>Usual causes: the account is private, the post was deleted, the link belongs to a different tool, or Instagram is temporarily refusing requests. Check the link and try again a little later.</p></details></section>
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/">Reels Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+</div></main>
+</Base>

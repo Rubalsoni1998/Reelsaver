@@ -1,0 +1,43 @@
+---
+import Base from "../layouts/Base.astro";
+const page = {
+  "lang": "en",
+  "title": "Instagram Download Guides – Reels, Video and Audio | ReelSaver",
+  "description": "Simple step-by-step guides for saving Instagram reels on iPhone and Android, getting clean copies and downloading reel audio.",
+  "keywords": "instagram download guides, how to save instagram reels, instagram reels tutorial, reel downloader help",
+  "robots": "index, follow, max-image-preview:large",
+  "canonical": "https://reelsaver.mxcalculator.com/guides",
+  "ogType": "website",
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelsaver.mxcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guides",
+            "item": "https://reelsaver.mxcalculator.com/guides"
+          }
+        ]
+      }
+    ]
+  },
+  "current": "/guides"
+};
+---
+<Base {...page}>
+<main><div class="wrap">
+<section class="hero"><h1>Instagram Download Guides</h1>
+<p class="lead">Step-by-step help for saving reels, videos and audio on your phone or computer.</p></section>
+<section><ul class="checks guide-list"><li><a href="/save-instagram-reels-on-iphone"><strong>How to Save Instagram Reels on iPhone</strong></a><br>Learn how to save Instagram reels on iPhone or iPad in a few taps. Copy the link, paste it into ReelSaver and keep the video in Files or Photos.</li><li><a href="/download-instagram-reels-on-android"><strong>How to Download Instagram Reels on Android</strong></a><br>Download Instagram reels on any Android phone without installing an app. Copy the link, paste it into ReelSaver and find the MP4 in Downloads or your gallery.</li><li><a href="/download-instagram-reels-without-watermark"><strong>How to Download Instagram Reels Without a Watermark</strong></a><br>Want a clean copy of an Instagram reel? See how to download public reels as MP4 with no extra logo or overlay added, in the original quality.</li><li><a href="/instagram-reel-audio-download"><strong>How to Download Instagram Reel Audio</strong></a><br>Save the sound from an Instagram reel or video as an audio file. Learn how audio downloads work, which format you get and how to use it responsibly.</li></ul></section>
+<section id="more-tools"><h2>More free tools</h2><ul class="checks tool-links"><li><a href="/">Reels Downloader</a></li><li><a href="/video">Video Downloader</a></li><li><a href="/photo">Photo Downloader</a></li><li><a href="/audio">Audio Downloader</a></li><li><a href="/stories">Story Downloader</a></li><li><a href="/facebook">Facebook Downloader</a></li></ul></section>
+</div></main>
+</Base>
