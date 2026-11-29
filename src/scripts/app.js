@@ -18,8 +18,13 @@
   // Same-origin setup: "/api/resolve". Separate API host: "https://api.yoursite.com/api/resolve".
   var CONFIG = {
     apiEndpoint: "/api/resolve",
-    autoSubmitDefault: true
+    autoSubmitDefault: true,
+    // Longest the visitor waits before the error card appears (milliseconds).
+    // Failures that come back sooner are shown straight away.
+    timeoutMs: 7000
   };
+
+  var DEFAULT_ERROR = "The post may be private, removed or age-restricted, or the link is incorrect. Check the link and try again.";
 
   // Each pattern is anchored (the link must start the text or follow a space/punctuation)
   // and captures the link in group 1.
@@ -132,10 +137,36 @@
     stateBox.appendChild(box);
   }
 
+  // Back to an empty input bar. Used by "Try again" and "Download again".
+  function resetInput() {
+    clearState();
+    input.value = "";
+    input.classList.remove("invalid");
+    input.focus();
+  }
+
+  function warningIcon() {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    var attrs = { viewBox: "0 0 24 24", width: "22", height: "22", fill: "none", stroke: "currentColor",
+      "stroke-width": "2", "stroke-linecap": "round", "stroke-linejoin": "round", "aria-hidden": "true", "class": "err-icon" };
+    Object.keys(attrs).forEach(function (k) { svg.setAttribute(k, attrs[k]); });
+    var path = document.createElementNS(ns, "path");
+    path.setAttribute("d", "M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z");
+    var line = document.createElementNS(ns, "path");
+    line.setAttribute("d", "M12 9v4M12 17h.01");
+    svg.appendChild(path);
+    svg.appendChild(line);
+    return svg;
+  }
+
   function showError(title, message, hint) {
     clearState();
     var box = el("div", "card state-error");
-    box.appendChild(el("h3", "", title));
+    var head = el("div", "err-head");
+    head.appendChild(warningIcon());
+    head.appendChild(el("h3", "", title));
+    box.appendChild(head);
     box.appendChild(el("p", "", message));
     if (hint) {
       var p2 = el("p", "");
@@ -148,12 +179,7 @@
     }
     var retry = el("button", "btn ghost", "Try again");
     retry.type = "button";
-    retry.addEventListener("click", function () {
-      clearState();
-      input.value = "";
-      input.classList.remove("invalid");
-      input.focus();
-    });
+    retry.addEventListener("click", resetInput);
     box.appendChild(retry);
     stateBox.appendChild(box);
   }
@@ -165,7 +191,7 @@
     stateBox.appendChild(box);
   }
 
-  function showResult(data, sourceLink) {
+  function showResult(data) {
     clearState();
     var box = el("div", "card result");
     if (data.thumbnail) {
@@ -207,10 +233,7 @@
 
     var again = el("button", "again", "Download again");
     again.type = "button";
-    again.addEventListener("click", function () {
-      // Re-resolve: the signed links expire after a few minutes.
-      if (sourceLink) { input.value = sourceLink; run(sourceLink); }
-    });
+    again.addEventListener("click", resetInput);
     info.appendChild(again);
 
     box.appendChild(info);
@@ -220,7 +243,7 @@
   // ---- Request (real API, or a fake one for previewing the UI locally) -------
   // Preview without a backend, on localhost or a file:// page only:
   //   ?demo=1      pretend success after ~1.5 s
-  //   ?demo=error  pretend failure after ~6.5 s
+  //   ?demo=error  pretend failure after ~6.5 s (like the reference site)
   var demo = null;
   if (/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)) {
     var m = location.search.match(/[?&]demo=(\w+)/);
@@ -242,10 +265,13 @@
         }, demo === "error" ? 6500 : 1500);
       });
     }
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = controller ? setTimeout(function () { controller.abort(); }, CONFIG.timeoutMs) : null;
     return fetch(CONFIG.apiEndpoint, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: link, type: type })
+      body: JSON.stringify({ url: link, type: type }),
+      signal: controller ? controller.signal : undefined
     }).then(function (res) {
       return res.json().catch(function () { return null; }).then(function (data) {
         if (!res.ok || !data || data.error || !data.items || !data.items.length) {
@@ -257,6 +283,12 @@
         }
         return data;
       });
+    }).then(function (data) {
+      clearTimeout(timer);
+      return data;
+    }, function (err) {
+      clearTimeout(timer);
+      throw err;
     });
   }
 
@@ -273,7 +305,7 @@
       if (other) {
         showError("Wrong type of link", "This link can't be used with this tool.", other);
       } else {
-        showError("Couldn't download this link", "That doesn't look like a valid link for this tool. Check it and try again.");
+        showError("Couldn't download this link", "That doesn't look like a valid link for this tool. Check the link and try again.");
       }
       return;
     }
@@ -291,11 +323,11 @@
 
     request(link)
       .then(function (data) {
-        showResult(data, link);
+        showResult(data);
         input.value = ""; // ready for the next link
       })
       .catch(function (err) {
-        showError("Couldn't download this link", (err && err.userMessage) || "The post may be private, removed, or temporarily unavailable.");
+        showError("Couldn't download this link", (err && err.userMessage) || DEFAULT_ERROR);
       })
       .then(function () { buttonLoading(false); progressDone(); });
   }
