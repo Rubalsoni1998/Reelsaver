@@ -17,11 +17,11 @@
   // natively instead of opening it. The "download" attribute alone is ignored cross-origin.
   // Same-origin setup: "/api/resolve". Separate API host: "https://api.yoursite.com/api/resolve".
   var CONFIG = {
-    apiEndpoint: "/api/resolve",
+    apiEndpoint: "https://reelsaver-api-14501464181.asia-south1.run.app/api/v1/resolve",
     autoSubmitDefault: true,
     // Longest the visitor waits before the error card appears (milliseconds).
     // Failures that come back sooner are shown straight away.
-    timeoutMs: 7000
+    timeoutMs: 30000
   };
 
   var DEFAULT_ERROR = "The post may be private, removed or age-restricted, or the link is incorrect. Check the link and try again.";
@@ -274,6 +274,16 @@
       signal: controller ? controller.signal : undefined
     }).then(function (res) {
       return res.json().catch(function () { return null; }).then(function (data) {
+        // Convert the Cloud Run (yt-dlp) response into the shape this page expects.
+        if (data && data.ok && data.media && data.media.choices) {
+          data = {
+            title: data.media.title,
+            thumbnail: data.media.thumbnailUrl,
+            items: data.media.choices.map(function (c) {
+              return { label: c.label, url: c.url, filename: c.filename, play: c.kind === "open" };
+            })
+          };
+        }
         if (!res.ok || !data || data.error || !data.items || !data.items.length) {
           // The backend should confirm the post really contains the requested media
           // (video / photo / audio) and may answer { error, message }.
