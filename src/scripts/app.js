@@ -73,7 +73,14 @@
     var m = (text || "").match(pattern);
     if (!m) return null;
     var link = m[1].replace(/[),.;]+$/, "");
-    return /^https?:\/\//i.test(link) ? link : "https://" + link;
+    link = /^https?:\/\//i.test(link) ? link : "https://" + link;
+    // Instagram tabs accept Instagram links only (the host must really be instagram).
+    if (kind !== "facebook") {
+      var host = "";
+      try { host = new URL(link).hostname.toLowerCase(); } catch (e) { return null; }
+      if (!/^(www\.|m\.)?(instagram\.com|instagr\.am)$/.test(host)) return null;
+    }
+    return link;
   }
 
   function clearState() { stateBox.innerHTML = ""; }
