@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ToolTabs from "../components/ToolTabs.astro";
 import Tool from "../components/Tool.astro";
 const page = {
   "lang": "en",
@@ -131,6 +132,7 @@ const tool = {
 <Base {...page}>
 <main><div class="wrap">
 <section class="hero">
+<ToolTabs lang={page.lang} current={page.current} />
 <h1>Instagram Story Downloader</h1>
 <p class="lead">Paste the link of a live public story and save it to your device.</p>
 <Tool {...tool} />

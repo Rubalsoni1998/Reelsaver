@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import ToolTabs from "../../components/ToolTabs.astro";
 import Tool from "../../components/Tool.astro";
 const page = {
   "lang": "ar",
@@ -168,6 +169,7 @@ const tool = {
 <Base {...page}>
 <main><div class="wrap">
 <section class="hero">
+<ToolTabs lang={page.lang} current={page.current} />
 <h1>تحميل ريلز إنستغرام</h1>
 <p class="lead">الصق رابط ريل عام واحصل على ملف MP4 يمكنك الاحتفاظ به أو مشاركته بشكل خاص أو مشاهدته دون اتصال. مجاني وسريع وبدون تطبيق.</p>
 <Tool {...tool} />

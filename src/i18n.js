@@ -1,25 +1,12 @@
 // Shared site data: nav items, language list and footer text per language.
 export const tools = [
-  {
-    "href": "/",
-    "label": "Reels"
-  },
-  {
-    "href": "/video",
-    "label": "Video"
-  },
-  {
-    "href": "/photo",
-    "label": "Photo"
-  },
-  {
-    "href": "/audio",
-    "label": "Audio"
-  },
-  {
-    "href": "/guides",
-    "label": "Guides"
-  }
+  { href: "/", label: "Reels" },
+  { href: "/video", label: "Video" },
+  { href: "/photo", label: "Photo" },
+  { href: "/audio", label: "Audio" },
+  { href: "/stories", label: "Stories" },
+  { href: "/facebook", label: "Facebook" },
+  { href: "/guides", label: "Guides" },
 ];
 
 export const languages = [

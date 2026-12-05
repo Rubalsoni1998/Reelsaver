@@ -20,7 +20,16 @@ const OG_ALT = "ReelSaver - save Instagram reels, videos, photos and audio";
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content={description}>
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#ffffff">
+<script is:inline>
+(function () {
+  try {
+    var t = localStorage.getItem("rs-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+})();
+</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -48,10 +57,11 @@ const OG_ALT = "ReelSaver - save Instagram reels, videos, photos and audio";
 {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 </head>
 <body>
-<Header lang={lang} current={current} />
+<Header lang={lang} />
 <slot />
 <Footer lang={lang} />
 <script>
+  import "../scripts/chrome.js";
   import "../scripts/app.js";
 </script>
 </body>

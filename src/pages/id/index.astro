@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import ToolTabs from "../../components/ToolTabs.astro";
 import Tool from "../../components/Tool.astro";
 const page = {
   "lang": "id",
@@ -167,6 +168,7 @@ const tool = {
 <Base {...page}>
 <main><div class="wrap">
 <section class="hero">
+<ToolTabs lang={page.lang} current={page.current} />
 <h1>Download Reels Instagram</h1>
 <p class="lead">Tempel link reel publik dan dapatkan file MP4 yang bisa disimpan, dibagikan secara pribadi, atau ditonton offline. Gratis, cepat, tanpa aplikasi.</p>
 <Tool {...tool} />
